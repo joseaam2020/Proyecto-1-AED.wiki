@@ -11,7 +11,7 @@ Para este proyecto se asigno la implementacion de Monster TecG. Este es un juego
 ![](https://media.discordapp.net/attachments/763904847153594388/776911218836373514/architecture.png)
 
 **Estructuras de datos desarrolladas**
-Para Este pryecto se utilizaron tres tipos de listas: la lista simple, la lista doblemente enlazada y la lista circular. Cada una se utilizo en diferentes situaciones, la lista simple siendo util para guardar series de datos de manera fácil y rapida, la lista doblemente enlazada para guardar el historial de la partida y a lista circular para guardar la mano de los jugadores. Para cada una de estas listas se desarrollo un diferente tipo de nodo que cumpliera con las caracteristcas necesarias y metodos que permitieran insertar, eliminar y recuperar los datos guardados en las listas. 
+Para este proyecto se utilizaron tres tipos de listas: la lista simple, la lista doblemente enlazada y la lista circular. Cada una se utilizo en diferentes situaciones, la lista simple siendo util para guardar series de datos de manera fácil y rapida, la lista doblemente enlazada para guardar el historial de la partida y la lista circular para guardar la mano de los jugadores. Para cada una de estas listas se desarrollo un diferente tipo de nodo que cumpliera con las caracteristcas necesarias y metodos que permitieran insertar, eliminar y recuperar los datos guardados en las listas. 
 
 Además de la listas se utilizó un arreglo de pila para guardar las cartas de la baraja, que funcionó de manera conveniente para conseguir cartas en el orden necesario que pudieran ser agregadas a las manos de los jugadores. 
 **Algoritmos desarrollados**
