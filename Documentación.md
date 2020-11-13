@@ -5,6 +5,8 @@ Para este proyecto se asigno la implementacion de Monster TecG. Este es un juego
 
 **Diagrama de clases**
 ![](https://media.discordapp.net/attachments/763904847153594388/776911222817030165/class_diagram.png?width=570&height=484)
+
+
 **Diagrama de arquitectura**
 ![](https://media.discordapp.net/attachments/763904847153594388/776911218836373514/architecture.png)
 
@@ -15,6 +17,8 @@ Además de la listas se utilizó un arreglo de pila para guardar las cartas de l
 **Algoritmos desarrollados**
 **Lecciones aprendidas**
 Jose Arroyo: Durante este proyecto aprendí como comunicarme con mi compañero en el transcurso de un proyecto más extenso, ya que había que usar de manera eficiente el tiempo de reuniones para la planeacion del codigo, de tal manera que el proyecto diera resultados optimos. Estoy satisfecho con la manera en que nos comunicamos, ya que es la primera vez que la integracion del codigo de ambos no genero problemas severos. También durante este periodo aprendí a utilizar de mejor manera las herramientas de IntelliJ, como lo es la herramienta para crear GUI y la herramienta para facilitar la visualizacion de Github, las cuales aceleraron el proceso de desarrollo del proyecto. Además, otra lección que aprendi durante este proyecto es la de la busqueda de informacion, ya que al tener problemas con el codigo (en especial la implementación del servidor para Sockets) tuve que desarrollar mis habilidades de busqueda hasta poder encontrar la solución dada a mi problema utilizando fuentes como StackOverFlow y la documentacion de Java dada por Oracle. > 1. * 
+
+
 *Andrés Prado: Para este proyecto se presenta la necesidad del buen entendimiento de como funcionan las listas enlazadas y sus respectivos nodos en java y se exije saber utilizarlas para poder llevar el proyecto a cabo. A lo largo del proyecto se presentaron diferentes ratos de herramientas completamente nuevas como el uso de maven y json que son herramientas eficientes a la hora de programar sin embargo al ser herramientas nuevas necesitamos buscar información y aprender del manejo de estas para poder sacar el desarrollo del programa adelante. La oportunidad de trasladar lo que hicimos a un interfaz para ver y entender mejor como se aplican diferentes lógicas de programación nos enseñó mucho de como debemos programar y buenas prácticas e ideas a la hora de hacerlas, por ejemplo el uso de un código de carta para facilitar el envío de información de esta permitió que en vez de mandar muchas variables datos de las cartas pudiesemos solamente enviar un código y descomponerlo en las diferentes variables que poseía la carta de manera más eficiente. >2.*
 
 Para el desarrollo de este proyecto se usaron varias estructuras de datos dependiendo los requerimientos del programa en ciertas partes, para la mano del jugador se utilizó una mano que era una lista circular, para poder viajar por toda la mano ida y vuelta y que no se acabara. Para armar el juego se utilizó una lista simple, ya que el juego es unidireccional, no se pueden devolver a jugar otros turnos pasados, sin embargo ocupaba tener repetición, que para esta decidimos usar una lista doblemente enlazada para poder viajar de turno a turno sin problema, y finalmente para extraer cartas hacia la mano hicimos una baraja tipo stack, que es realmente una pila donde se almacenan otras cartas para utilizar a lo largo del juego.
